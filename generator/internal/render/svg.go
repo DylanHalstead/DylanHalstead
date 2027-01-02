@@ -11,11 +11,12 @@ import (
 )
 
 const (
-	ink    = "#dae1eb"
-	muted  = "#a4afc3"
-	cyan   = "#8be9fd"
-	green  = "#64e990"
-	purple = "#bd93f9"
+	background = "#090d13"
+	ink        = "#dae1eb"
+	muted      = "#a4afc3"
+	cyan       = "#8be9fd"
+	green      = "#64e990"
+	purple     = "#bd93f9"
 )
 
 type canvas struct {
@@ -52,9 +53,9 @@ func (s section) svg(rest ...section) []byte {
 	}
 	return fmt.Appendf(nil, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d" role="img" aria-label="%s" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-size="%d">
 <title>%s</title>
-<rect width="100%%" height="100%%" rx="6" fill="#090d13"/>
+<rect width="100%%" height="100%%" rx="6" fill="%s"/>
 %s</svg>
-`, s.width, height, s.width, height, html.EscapeString(title), s.size, html.EscapeString(title), body.String())
+`, s.width, height, s.width, height, html.EscapeString(title), s.size, html.EscapeString(title), background, body.String())
 }
 
 func (s *canvas) text(x, y int, color, value string) {
