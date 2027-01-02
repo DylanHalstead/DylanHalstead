@@ -238,14 +238,19 @@ func (c *collector) change(t time.Time, change fileChange) {
 	lang.Weeks[dayIndex(t.In(c.now.Location()), c.langStart)/7] += lines
 }
 
+// Delimit Enry names so membership matches the whole name, not a substring.
+const chartLanguageBlacklist = "|AsciiDoc|Markdown|Org|Text|Textile|reStructuredText|" +
+	"CSV|INI|JSON|JSON with Comments|JSON5|JSONLD|MiniYAML|TOML|TSV|XML|YAML|" +
+	"EditorConfig|Git Attributes|Git Config|Go Module|Go Workspace|" +
+	"Mermaid|PlantUML|SVG|"
+
 func chartLanguage(filename, detected string) string {
-	switch detected {
-	case "Markdown", "JSON", "SVG":
-		return ""
-	}
 	// Enry can classify .tsx as XML when no file contents are available.
 	if strings.EqualFold(path.Ext(filename), ".tsx") {
 		return "TypeScript"
+	}
+	if strings.Contains(chartLanguageBlacklist, "|"+detected+"|") {
+		return ""
 	}
 	return detected
 }

@@ -77,19 +77,28 @@ func TestLanguageChartFiltersAndGroupsChanges(t *testing.T) {
 	for _, change := range []fileChange{
 		{path: "README.md", added: 20},
 		{path: "config.json", removed: 10},
+		{path: "app.code-workspace", added: 9},
+		{path: "settings.jsonc", removed: 2},
+		{path: "settings.json5", added: 3},
+		{path: "profile.toml", added: 3},
+		{path: "workflow.yaml", removed: 2},
+		{path: "notes.txt", added: 3},
+		{path: "config.xml", added: 3},
+		{path: "go.mod", added: 5},
+		{path: ".gitconfig", removed: 1},
 		{path: "logo.svg", added: 7},
 		{path: "client.ts", added: 2},
 		{path: "App.tsx", removed: 3},
 		{path: "client.js", added: 4},
 		{path: "App.jsx", removed: 2},
-		{path: "main.go", added: 4},
+		{path: "query.sql", added: 4},
 	} {
 		c.change(now, change)
 	}
 
 	r := c.finish(2)
-	if r.LinesAdded != 37 || r.LinesRemoved != 15 {
-		t.Errorf("activity totals = +%d/-%d, want +37/-15", r.LinesAdded, r.LinesRemoved)
+	if r.LinesAdded != 63 || r.LinesRemoved != 20 {
+		t.Errorf("activity totals = +%d/-%d, want +63/-20", r.LinesAdded, r.LinesRemoved)
 	}
 	want := []Language{
 		{Name: "JavaScript", Total: 6, Weeks: []int{6}},
