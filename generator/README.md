@@ -13,7 +13,7 @@ Use Go 1.24 or later. CI and unattended refresh use the latest Go 1.27 patch. Hi
 /tmp/profile generate languages -config profile.toml -output /tmp/preview
 ```
 
-With `[intro]` in `profile.toml`, `generate` combines the configured sections into `assets/profile.svg`, `assets/profile-mobile.svg`, and a text alternative at `assets/profile.txt`. Set `login`, `quote`, `author`, `name`, and `bio` as shown in [the profile configuration](../profile.toml). The profile README also links to the full text report, including the chart's weekly values.
+With `[intro]` in `profile.toml`, `generate` combines the configured sections into `assets/profile.svg`, `assets/profile-mobile.svg`, and a text alternative at `assets/profile.txt`. Set `login`, `quote`, `author`, `name`, and `bio` as shown in [the profile configuration](../profile.toml). The profile image links to the full text report, including the chart's weekly values.
 
 Omit `[intro]` to generate separate files, or pass `toolkit`, `activity`, or `languages` before any flags to export just that section. A section export does not update the combined profile. Paths are relative to the working directory. Files are replaced individually; for publication, generate into a fresh directory and publish it only if the command succeeds.
 
