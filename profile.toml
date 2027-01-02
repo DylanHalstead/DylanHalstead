@@ -1,0 +1,23 @@
+account = "DylanHalstead"
+timezone = "America/New_York"
+
+[intro]
+login = "dylan"
+quote = "Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program."
+author = "Linus Torvalds"
+name = "Dylan Halstead"
+bio = "I'm a full-stack engineer who gravitates toward the backend. I enjoy building scalable systems and working through the performance and reliability challenges that come with processing data at scale. I spend more time than I probably should poking and prodding at my dotfiles."
+
+[toolkit]
+Backend = ["Gin", "NestJS", "Express", "FastAPI", "Flask", "Rails"]
+Databases = ["PostgreSQL", "DynamoDB", "Firestore", "Redis"]
+"Data engineering" = ["Airbyte", "BigQuery", "dbt", "Dataform"]
+Infrastructure = ["AWS", "GCP", "Cloudflare", "Terraform", "AWS CDK", "Docker", "Kubernetes"]
+Frontend = ["React", "Next.js", "TanStack", "SvelteKit"]
+
+[activity]
+window = "12mo"
+
+[languages]
+window = "90d"
+limit = 4
