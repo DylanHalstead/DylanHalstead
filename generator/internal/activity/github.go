@@ -153,13 +153,21 @@ func (a client) repositories(ctx context.Context) ([]repository, error) {
 			return false, errors.New("invalid repository name")
 		}
 		name := strings.ToLower(r.Name)
-		if !seen[name] && !strings.EqualFold(name, a.account) {
+		if !seen[name] {
 			repos = append(repos, r)
 			seen[name] = true
 		}
 		return false, nil
 	})
 	return repos, err
+}
+
+func (a client) forRepository(r repository) client {
+	// The workflow token could still read its own repository if it becomes private after discovery.
+	if !a.private && strings.EqualFold(r.Name, a.account) {
+		a.token = ""
+	}
+	return a
 }
 
 func (a client) target(r repository) cloneTarget {

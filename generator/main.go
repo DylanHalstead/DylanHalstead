@@ -53,7 +53,6 @@ func run(ctx context.Context, args []string) error {
 	if cfg.stats.ActivityWindow != "" || cfg.stats.LanguageWindow != "" {
 		options := cfg.stats
 		options.PersonalToken = os.Getenv("PROFILE_TOKEN")
-		// Use the workflow token only in the excluded profile repository.
 		if os.Getenv("GITHUB_ACTIONS") == "true" && strings.EqualFold(os.Getenv("GITHUB_REPOSITORY"), options.Account+"/"+options.Account) {
 			options.ActionsToken = os.Getenv("GITHUB_TOKEN")
 		}

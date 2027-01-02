@@ -109,17 +109,18 @@ func collect(ctx context.Context, opts Options, api client) (Report, error) {
 		return Report{}, fmt.Errorf("discover repositories: %w", err)
 	}
 	for _, repo := range repos {
+		repoAPI := api.forRepository(repo)
 		// Reviews and merges can be recent even if no new commits were pushed.
 		if !start.IsZero() {
-			if err := api.pullRequests(ctx, repo, start, c.now, c.recordPull); err != nil {
+			if err := repoAPI.pullRequests(ctx, repo, start, c.now, c.recordPull); err != nil {
 				return Report{}, err
 			}
 		}
 		if dateKey(repo.PushedAt.In(opts.Now.Location())).Before(first) {
 			continue
 		}
-		err := withClone(ctx, api.target(repo), func(ctx context.Context, dir string) error {
-			return c.scan(ctx, dir, first, func(sha string) (bool, error) { return api.authored(ctx, repo, sha) })
+		err := withClone(ctx, repoAPI.target(repo), func(ctx context.Context, dir string) error {
+			return c.scan(ctx, dir, first, func(sha string) (bool, error) { return repoAPI.authored(ctx, repo, sha) })
 		})
 		if err != nil {
 			return Report{}, err

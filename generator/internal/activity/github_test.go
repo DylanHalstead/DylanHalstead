@@ -82,10 +82,36 @@ func TestRepositoryScope(t *testing.T) {
 				if strings.Contains(err.Error(), "secret") || strings.Contains(err.Error(), "private-name") {
 					t.Fatal("error leaked private information")
 				}
-			} else if len(repos) != 1 || repos[0].Name != "private-name" {
+			} else if len(repos) != 2 || repos[0].Name != "Alice" || repos[1].Name != "private-name" {
 				t.Fatalf("unexpected scope: %+v", repos)
 			}
 		})
+	}
+}
+
+func TestProfileRepositoryPublicReadsAreAnonymous(t *testing.T) {
+	opts := Options{Account: "alice", ActionsToken: "runner", ActivityWindow: Year, Now: time.Date(2026, 12, 29, 12, 0, 0, 0, time.UTC)}
+	api := newClient(opts)
+	api.http.Transport = transport(func(req *http.Request) (*http.Response, error) {
+		switch req.URL.Path {
+		case "/users/alice/repos":
+			return response(200, `[{"owner":{"login":"alice","type":"User"},"name":"alice","private":false,"fork":false,"pushed_at":"2024-01-01T00:00:00Z"}]`), nil
+		case "/repos/alice/alice/pulls":
+			if req.Header.Get("Authorization") != "" {
+				t.Error("sent a repository credential for a public-only read")
+			}
+			return response(200, `[{"number":1,"user":{"login":"alice"},"created_at":"2026-12-20T00:00:00Z","updated_at":"2026-12-21T00:00:00Z","merged_at":"2026-12-21T00:00:00Z"}]`), nil
+		default:
+			t.Fatalf("unexpected request: %s", req.URL)
+			return nil, nil
+		}
+	})
+	r, err := collect(t.Context(), opts, api)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if r.PRsMerged != 1 {
+		t.Fatalf("profile repository contributed %d merged PRs, want 1", r.PRsMerged)
 	}
 }
 
