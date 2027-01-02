@@ -224,6 +224,10 @@ func (c *collector) change(t time.Time, change fileChange) {
 	if !inWindow(t, c.langStart, c.now) {
 		return
 	}
+	name = chartLanguage(change.path, name)
+	if name == "" {
+		return
+	}
 	lang := c.languages[name]
 	if lang == nil {
 		lang = &Language{Name: name, Weeks: make([]int, c.weeks)}
@@ -232,6 +236,18 @@ func (c *collector) change(t time.Time, change fileChange) {
 	lines := change.added + change.removed
 	lang.Total += lines
 	lang.Weeks[dayIndex(t.In(c.now.Location()), c.langStart)/7] += lines
+}
+
+func chartLanguage(filename, detected string) string {
+	switch detected {
+	case "Markdown", "JSON", "SVG":
+		return ""
+	}
+	// Enry can classify .tsx as XML when no file contents are available.
+	if strings.EqualFold(path.Ext(filename), ".tsx") {
+		return "TypeScript"
+	}
+	return detected
 }
 
 func (c *collector) finish(limit int) Report {

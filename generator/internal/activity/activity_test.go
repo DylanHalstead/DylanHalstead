@@ -68,6 +68,39 @@ func TestHistory(t *testing.T) {
 	}
 }
 
+func TestLanguageChartFiltersAndGroupsChanges(t *testing.T) {
+	now := time.Date(2026, 12, 29, 12, 0, 0, 0, time.UTC)
+	c := collector{
+		now: now, start: dateKey(now), langStart: dateKey(now), weeks: 1,
+		days: make(map[time.Time]*day), languages: make(map[string]*Language),
+	}
+	for _, change := range []fileChange{
+		{path: "README.md", added: 20},
+		{path: "config.json", removed: 10},
+		{path: "logo.svg", added: 7},
+		{path: "client.ts", added: 2},
+		{path: "App.tsx", removed: 3},
+		{path: "client.js", added: 4},
+		{path: "App.jsx", removed: 2},
+		{path: "main.go", added: 4},
+	} {
+		c.change(now, change)
+	}
+
+	r := c.finish(2)
+	if r.LinesAdded != 37 || r.LinesRemoved != 15 {
+		t.Errorf("activity totals = +%d/-%d, want +37/-15", r.LinesAdded, r.LinesRemoved)
+	}
+	want := []Language{
+		{Name: "JavaScript", Total: 6, Weeks: []int{6}},
+		{Name: "TypeScript", Total: 5, Weeks: []int{5}},
+		{Name: "Other", Total: 4, Weeks: []int{4}},
+	}
+	if !reflect.DeepEqual(r.Languages, want) {
+		t.Errorf("language chart = %+v, want %+v", r.Languages, want)
+	}
+}
+
 func TestPersonalCollection(t *testing.T) {
 	dir := t.TempDir()
 	source := filepath.Join(dir, "source")
