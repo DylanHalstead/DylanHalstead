@@ -1,6 +1,6 @@
 # Profile generator
 
-Builds the desktop SVG, mobile SVG, and text report for the GitHub profile from [`profile.toml`](../profile.toml).
+Builds desktop and mobile SVGs for the GitHub profile from [`profile.toml`](../profile.toml).
 
 ## Preview locally
 
@@ -12,7 +12,7 @@ preview=$(mktemp -d)
 /tmp/profile generate -output "$preview"
 ```
 
-Open `profile.svg`, `profile-mobile.svg`, or `profile.txt` in the preview directory. The CLI reads `profile.toml` and writes to `assets/` by default. It replaces files individually, so use a fresh directory when preparing a set for publication.
+Open `profile.svg` or `profile-mobile.svg` in the preview directory. The CLI reads `profile.toml` and writes to `assets/` by default. It replaces files individually, so use a fresh directory when preparing a set for publication.
 
 With `[intro]`, the generator combines the configured sections into one profile. Omit it for standalone SVGs, or pass `toolkit`, `activity`, or `languages` after `generate` and before the flags. Toolkit-only generation needs no GitHub account or network access. The two stats windows accept `90d` or `12mo`; `timezone` controls their calendar boundaries and defaults to UTC. The language chart shows four named languages by default (`limit` accepts 1–6), plus `Other` when needed.
 
@@ -24,7 +24,7 @@ The language chart ranks additions plus deletions in seven-day buckets. Common p
 
 ## Publish to GitHub Pages
 
-Set **Settings → Pages → Source** to **GitHub Actions**. The [refresh workflow](../.github/workflows/refresh.yml) runs Mondays at 06:17 UTC. To publish now, use **Actions → Refresh profile → Run workflow** on the default branch. The deployment publishes all three files without committing them.
+Set **Settings → Pages → Source** to **GitHub Actions**. The [refresh workflow](../.github/workflows/refresh.yml) runs Mondays at 06:17 UTC. To publish now, use **Actions → Refresh profile → Run workflow** on the default branch. The deployment publishes both SVGs without committing them.
 
 ### Private activity (optional)
 

@@ -45,8 +45,8 @@ jobs:
           fi
           output=$(mktemp -d)
           "$RUNNER_TEMP/profile" generate -output "$output"
-          if [[ ! -s "$output/profile.svg" || ! -s "$output/profile-mobile.svg" || ! -s "$output/profile.txt" ]]; then
-            echo 'Expected profile images and text. Check the [intro] configuration.' >&2
+          if [[ ! -s "$output/profile.svg" || ! -s "$output/profile-mobile.svg" ]]; then
+            echo 'Expected desktop and mobile profile SVGs. Check the [intro] configuration.' >&2
             exit 1
           fi
           printf 'path=%s\n' "$output" >> "$GITHUB_OUTPUT"

@@ -58,7 +58,7 @@ func TestLongIntroPromptWrapsOnMobile(t *testing.T) {
 	}
 }
 
-func TestReportFormatsAgree(t *testing.T) {
+func TestReportSVGsAgree(t *testing.T) {
 	report := activity.Report{
 		ActivityWindow: activity.Year, LanguageWindow: activity.Quarter,
 		Commits: 4, Weekdays: [7]int{3, 0, 0, 0, 0, 0, 1},
@@ -67,11 +67,6 @@ func TestReportFormatsAgree(t *testing.T) {
 	intro := Intro{Login: "alex", Name: "Alex", Quote: "Quote", Author: "Writer", Bio: "Biography"}
 	combined := Images(&intro, []Category{{Label: "Tools", Items: []string{"Go", "Git"}}}, report)
 	standalone := Images(nil, nil, report)
-	for _, value := range []string{"Tools: Go, Git", "Monday: 75%", "Sunday: 25%", "Go (75.0%): 2 4 0", "Other (25.0%): 0 2 0"} {
-		if !bytes.Contains(combined["profile.txt"], []byte(value)) {
-			t.Errorf("text report missing %q", value)
-		}
-	}
 	for _, suffix := range []string{".svg", "-mobile.svg"} {
 		for name, expected := range map[string][]string{"profile": {"Go 75.0%", "Other 25.0%", "Sun 25%"}, "languages": {"Go 75.0%", "Other 25.0%"}, "activity": {"Sun 25%"}} {
 			data := standalone[name+suffix]

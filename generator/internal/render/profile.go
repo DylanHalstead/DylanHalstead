@@ -10,7 +10,7 @@ const (
 )
 
 // Images returns desktop and mobile SVGs. An intro combines the sections into
-// one profile and adds a text equivalent; otherwise each section stands alone.
+// one profile; otherwise each section stands alone.
 func Images(intro *Intro, toolkit []Category, report activity.Report) map[string][]byte {
 	images := make(map[string][]byte)
 	for _, view := range []layout{desktop, mobile} {
@@ -46,9 +46,6 @@ func Images(intro *Intro, toolkit []Category, report activity.Report) map[string
 		if intro != nil {
 			images["profile"+suffix] = intro.section(view).svg(sections...)
 		}
-	}
-	if intro != nil {
-		images["profile.txt"] = textProfile(*intro, toolkit, report)
 	}
 	return images
 }

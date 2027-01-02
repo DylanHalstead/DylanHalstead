@@ -30,10 +30,8 @@ Languages = ["Go"]
 		t.Fatal(err)
 	}
 	images := render.Images(cfg.intro, cfg.toolkit, activity.Report{ActivityWindow: cfg.stats.ActivityWindow, LanguageWindow: cfg.stats.LanguageWindow})
-	for _, value := range []string{"I like C++ & Go.", "Languages: Go", "Last 12 months", "Last 90 days", "Commits: 0"} {
-		if !bytes.Contains(images["profile.txt"], []byte(value)) {
-			t.Errorf("text alternative missing %q", value)
-		}
+	if len(images) != 2 {
+		t.Fatalf("got %d outputs, want two SVGs", len(images))
 	}
 	for _, name := range []string{"profile.svg", "profile-mobile.svg"} {
 		data := images[name]

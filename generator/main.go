@@ -66,9 +66,6 @@ func run(ctx context.Context, args []string) error {
 
 func writeImages(dir string, images map[string][]byte) error {
 	for name, data := range images {
-		if !strings.HasSuffix(name, ".svg") {
-			continue
-		}
 		var root struct {
 			XMLName xml.Name `xml:"svg"`
 		}
