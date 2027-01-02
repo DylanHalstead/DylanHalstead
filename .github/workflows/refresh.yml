@@ -1,0 +1,71 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version: '1.27.x'
+          check-latest: true
+          cache-dependency-path: generator/go.sum
+      - name: Test and build
+        working-directory: generator
+        run: |
+          go test -mod=readonly ./...
+          go build -mod=readonly -o "$RUNNER_TEMP/profile" .
+      - name: Generate assets
+        id: generate
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          REQUIRE_PRIVATE: ${{ vars.PROFILE_REQUIRE_PRIVATE }}
+        run: |
+          if [[ "$REQUIRE_PRIVATE" == true && -z "$PROFILE_TOKEN" ]]; then
+            echo 'Missing required PROFILE_TOKEN' >&2
+            exit 1
+          fi
+          output=$(mktemp -d)
+          "$RUNNER_TEMP/profile" generate -output "$output"
+          if [[ ! -s "$output/profile.svg" || ! -s "$output/profile-mobile.svg" || ! -s "$output/profile.txt" ]]; then
+            echo 'Expected profile images and text. Check the [intro] configuration.' >&2
+            exit 1
+          fi
+          printf 'path=%s\n' "$output" >> "$GITHUB_OUTPUT"
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ steps.generate.outputs.path }}
+
+  deploy:
+    needs: refresh
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

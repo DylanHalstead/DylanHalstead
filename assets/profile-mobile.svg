@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 1282" width="360" height="1282" role="img" aria-label="Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program. — Linus Torvalds. Dylan Halstead. I&#39;m a full-stack engineer who gravitates toward the backend. I enjoy building scalable systems and working through the performance and reliability challenges that come with processing data at scale. I spend more time than I probably should poking and prodding at my dotfiles. Backend: Gin, NestJS, Express, FastAPI, Flask, Rails. Databases: PostgreSQL, DynamoDB, Firestore, Redis. Data engineering: Airbyte, BigQuery, dbt, Dataform. Infrastructure: AWS, GCP, Cloudflare, Terraform, AWS CDK, Docker, Kubernetes. Frontend: React, Next.js, TanStack, SvelteKit. Personal repository statistics. Commits: 263. PRs merged: 3. PRs reviewed: 0. Repos contributed to: 4. Lines added: +15,507. Lines removed: −6,850. Longest streak: 4 days. Peak commits/day: 35. Peak PRs opened/day: 3. Peak languages/day: 10. Mon 28%. Tue 6%. Wed 6%. Thu 7%. Fri 16%. Sat 7%. Sun 30%. Lines changed by language: Markdown 57.5%. TypeScript 27.6%. JSON 7.8%. Shell 3.7%. Other 3.4%." font-family="Menlo,Consolas,'Liberation Mono',monospace" font-size="13">
+<title>Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program. — Linus Torvalds. Dylan Halstead. I&#39;m a full-stack engineer who gravitates toward the backend. I enjoy building scalable systems and working through the performance and reliability challenges that come with processing data at scale. I spend more time than I probably should poking and prodding at my dotfiles. Backend: Gin, NestJS, Express, FastAPI, Flask, Rails. Databases: PostgreSQL, DynamoDB, Firestore, Redis. Data engineering: Airbyte, BigQuery, dbt, Dataform. Infrastructure: AWS, GCP, Cloudflare, Terraform, AWS CDK, Docker, Kubernetes. Frontend: React, Next.js, TanStack, SvelteKit. Personal repository statistics. Commits: 263. PRs merged: 3. PRs reviewed: 0. Repos contributed to: 4. Lines added: +15,507. Lines removed: −6,850. Longest streak: 4 days. Peak commits/day: 35. Peak PRs opened/day: 3. Peak languages/day: 10. Mon 28%. Tue 6%. Wed 6%. Thu 7%. Fri 16%. Sat 7%. Sun 30%. Lines changed by language: Markdown 57.5%. TypeScript 27.6%. JSON 7.8%. Shell 3.7%. Other 3.4%.</title>
+<rect width="100%" height="100%" rx="6" fill="#090d13"/>
+<text x="14" y="28" fill="#dae1eb"><tspan fill="#64e990">dylan</tspan><tspan fill="#a4afc3">@</tspan><tspan fill="#8be9fd">github</tspan> <tspan fill="#bd93f9">~ ❯</tspan> fortune</text>
+<text x="14" y="56" fill="#a4afc3">“Most good programmers do programming not</text>
+<text x="14" y="76" fill="#a4afc3">because they expect to get paid or get</text>
+<text x="14" y="96" fill="#a4afc3">adulation by the public, but because it</text>
+<text x="14" y="116" fill="#a4afc3">is fun to program.”</text>
+<text x="14" y="136" fill="#a4afc3">— Linus Torvalds</text>
+<text x="14" y="176" fill="#bd93f9">~ ❯</text>
+<text x="46" y="176" fill="#dae1eb">whoami</text>
+<text x="14" y="206" font-size="18" font-weight="bold" fill="#fff">Dylan Halstead</text>
+<text x="14" y="231" fill="#dae1eb">I&#39;m a full-stack engineer who gravitates</text>
+<text x="14" y="251" fill="#dae1eb">toward the backend. I enjoy building</text>
+<text x="14" y="271" fill="#dae1eb">scalable systems and working through the</text>
+<text x="14" y="291" fill="#dae1eb">performance and reliability challenges</text>
+<text x="14" y="311" fill="#dae1eb">that come with processing data at scale.</text>
+<text x="14" y="331" fill="#dae1eb">I spend more time than I probably should</text>
+<text x="14" y="351" fill="#dae1eb">poking and prodding at my dotfiles.</text>
+<g transform="translate(0 361)">
+<text x="14" y="28" fill="#bd93f9">~ ❯</text>
+<text x="46" y="28" fill="#f1f4f7">cat toolkit.txt</text>
+<text x="14" y="58" fill="#8be9fd">Backend</text>
+<path d="M78 56H148" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="158" y="58" fill="#dae1eb">Gin · NestJS · Express</text>
+<text x="158" y="78" fill="#dae1eb">FastAPI · Flask · Rails</text>
+<text x="14" y="103" fill="#8be9fd">Databases</text>
+<path d="M94 101H148" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="158" y="103" fill="#dae1eb">PostgreSQL · DynamoDB</text>
+<text x="158" y="123" fill="#dae1eb">Firestore · Redis</text>
+<text x="14" y="148" fill="#8be9fd">Data engineering</text>
+<text x="158" y="148" fill="#dae1eb">Airbyte · BigQuery</text>
+<text x="158" y="168" fill="#dae1eb">dbt · Dataform</text>
+<text x="14" y="193" fill="#8be9fd">Infrastructure</text>
+<path d="M134 191H148" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="158" y="193" fill="#dae1eb">AWS · GCP · Cloudflare</text>
+<text x="158" y="213" fill="#dae1eb">Terraform · AWS CDK</text>
+<text x="158" y="233" fill="#dae1eb">Docker · Kubernetes</text>
+<text x="14" y="258" fill="#8be9fd">Frontend</text>
+<path d="M86 256H148" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="158" y="258" fill="#dae1eb">React · Next.js</text>
+<text x="158" y="278" fill="#dae1eb">TanStack · SvelteKit</text>
+</g>
+<g transform="translate(0 651)">
+<text x="14" y="28" fill="#bd93f9">~ ❯</text>
+<text x="46" y="28" fill="#f1f4f7">~/bin/stats</text>
+</g>
+<g transform="translate(0 684)">
+<text x="14" y="28" fill="#64e990">Activity</text>
+<path d="M88 23H224" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="234" y="28" fill="#a4afc3">Last 12 months</text>
+<text x="14" y="56" fill="#8be9fd">Commits</text>
+<path d="M80 54H312" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="322" y="56" fill="#dae1eb">263</text>
+<text x="14" y="79" fill="#8be9fd">PRs merged</text>
+<path d="M104 77H328" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="338" y="79" fill="#dae1eb">3</text>
+<text x="14" y="102" fill="#8be9fd">PRs reviewed</text>
+<path d="M120 100H328" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="338" y="102" fill="#dae1eb">0</text>
+<text x="14" y="125" fill="#8be9fd">Repos contributed to</text>
+<path d="M184 123H328" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="338" y="125" fill="#dae1eb">4</text>
+<text x="14" y="148" fill="#8be9fd">Lines added</text>
+<path d="M112 146H280" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="290" y="148" fill="#64e990">+15,507</text>
+<text x="14" y="171" fill="#8be9fd">Lines removed</text>
+<path d="M128 169H288" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="298" y="171" fill="#ff879e">−6,850</text>
+<text x="14" y="206" fill="#8be9fd">Longest streak</text>
+<path d="M136 204H288" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="298" y="206" fill="#dae1eb">4 days</text>
+<text x="14" y="229" fill="#8be9fd">Peak commits/day</text>
+<path d="M152 227H320" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="330" y="229" fill="#dae1eb">35</text>
+<text x="14" y="252" fill="#8be9fd">Peak PRs opened/day</text>
+<path d="M176 250H328" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="338" y="252" fill="#dae1eb">3</text>
+<text x="14" y="275" fill="#8be9fd">Peak languages/day</text>
+<path d="M168 273H320" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="330" y="275" fill="#dae1eb">10</text>
+<text x="14" y="310" fill="#8be9fd">Commits by weekday</text>
+<text x="14" y="338" fill="#a4afc3">Mon</text>
+<text x="322" y="338" fill="#a4afc3">Sun</text>
+<rect x="58" y="323" width="14" height="18" fill="#90a2bf"/><text x="65" y="358" text-anchor="middle" font-size="12" fill="#90a2bf">28%</text>
+<rect x="96" y="337" width="14" height="4" fill="#90a2bf"/><text x="103" y="358" text-anchor="middle" font-size="12" fill="#90a2bf">6%</text>
+<rect x="134" y="337" width="14" height="4" fill="#90a2bf"/><text x="141" y="358" text-anchor="middle" font-size="12" fill="#90a2bf">6%</text>
+<rect x="172" y="337" width="14" height="4" fill="#90a2bf"/><text x="179" y="358" text-anchor="middle" font-size="12" fill="#90a2bf">7%</text>
+<rect x="210" y="331" width="14" height="10" fill="#90a2bf"/><text x="217" y="358" text-anchor="middle" font-size="12" fill="#90a2bf">16%</text>
+<rect x="248" y="336" width="14" height="5" fill="#90a2bf"/><text x="255" y="358" text-anchor="middle" font-size="12" fill="#90a2bf">7%</text>
+<rect x="286" y="322" width="14" height="19" fill="#bd93f9"/><text x="293" y="358" text-anchor="middle" font-size="12" fill="#bd93f9">30%</text>
+</g>
+<g transform="translate(0 1056)">
+<text x="14" y="28" fill="#64e990">Lines changed</text>
+<path d="M128 23H240" fill="none" stroke="#52627e" stroke-width="1.5" stroke-dasharray="1.5 3"/>
+<text x="250" y="28" fill="#a4afc3">Last 90 days</text>
+<defs><pattern id="p0" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#78dce8" opacity=".10"/><path d="M0 0h2v2H0z M3 3h2v2H3z" fill="#78dce8" opacity=".58"/></pattern></defs>
+<path d="M14 112.3C23.2 112.3 32.4 77.7 41.7 77.7C50.9 77.7 60.1 148.2 69.3 148.2C78.6 148.2 87.8 122.0 97.0 122.0C106.2 122.0 115.4 157.7 124.7 157.7C133.9 157.7 143.1 157.7 152.3 157.7C161.6 157.7 170.8 127.3 180.0 127.3C189.2 127.3 198.4 156.8 207.7 156.8C216.9 156.8 226.1 123.0 235.3 123.0C244.6 123.0 253.8 158.0 263.0 158.0C272.2 158.0 281.4 155.3 290.7 155.3C299.9 155.3 309.1 158.0 318.3 158.0C327.6 158.0 336.8 158.0 346.0 158.0L346 158H14Z" fill="url(#p0)"/>
+<path d="M14 112.3C23.2 112.3 32.4 77.7 41.7 77.7C50.9 77.7 60.1 148.2 69.3 148.2C78.6 148.2 87.8 122.0 97.0 122.0C106.2 122.0 115.4 157.7 124.7 157.7C133.9 157.7 143.1 157.7 152.3 157.7C161.6 157.7 170.8 127.3 180.0 127.3C189.2 127.3 198.4 156.8 207.7 156.8C216.9 156.8 226.1 123.0 235.3 123.0C244.6 123.0 253.8 158.0 263.0 158.0C272.2 158.0 281.4 155.3 290.7 155.3C299.9 155.3 309.1 158.0 318.3 158.0C327.6 158.0 336.8 158.0 346.0 158.0" fill="none" stroke="#78dce8" opacity=".75"/>
+<text x="14" y="184" fill="#78dce8">Markdown</text>
+<text x="86" y="184" fill="#dae1eb">57.5%</text>
+<defs><pattern id="p1" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#ff79ae" opacity=".10"/><path d="M0 0h2v2H0z M3 3h2v2H3z" fill="#ff79ae" opacity=".58"/></pattern></defs>
+<path d="M14 112.3C23.2 112.3 32.4 75.9 41.7 75.9C50.9 75.9 60.1 110.9 69.3 110.9C78.6 110.9 87.8 122.0 97.0 122.0C106.2 122.0 115.4 157.7 124.7 157.7C133.9 157.7 143.1 157.7 152.3 157.7C161.6 157.7 170.8 60.8 180.0 60.8C189.2 60.8 198.4 146.5 207.7 146.5C216.9 146.5 226.1 122.9 235.3 122.9C244.6 122.9 253.8 158.0 263.0 158.0C272.2 158.0 281.4 155.3 290.7 155.3C299.9 155.3 309.1 158.0 318.3 158.0C327.6 158.0 336.8 158.0 346.0 158.0L346 158.0C336.8 158.0 327.6 158.0 318.3 158.0C309.1 158.0 299.9 155.3 290.7 155.3C281.4 155.3 272.2 158.0 263.0 158.0C253.8 158.0 244.6 123.0 235.3 123.0C226.1 123.0 216.9 156.8 207.7 156.8C198.4 156.8 189.2 127.3 180.0 127.3C170.8 127.3 161.6 157.7 152.3 157.7C143.1 157.7 133.9 157.7 124.7 157.7C115.4 157.7 106.2 122.0 97.0 122.0C87.8 122.0 78.6 148.2 69.3 148.2C60.1 148.2 50.9 77.7 41.7 77.7C32.4 77.7 23.2 112.3 14.0 112.3Z" fill="url(#p1)"/>
+<path d="M14 112.3C23.2 112.3 32.4 75.9 41.7 75.9C50.9 75.9 60.1 110.9 69.3 110.9C78.6 110.9 87.8 122.0 97.0 122.0C106.2 122.0 115.4 157.7 124.7 157.7C133.9 157.7 143.1 157.7 152.3 157.7C161.6 157.7 170.8 60.8 180.0 60.8C189.2 60.8 198.4 146.5 207.7 146.5C216.9 146.5 226.1 122.9 235.3 122.9C244.6 122.9 253.8 158.0 263.0 158.0C272.2 158.0 281.4 155.3 290.7 155.3C299.9 155.3 309.1 158.0 318.3 158.0C327.6 158.0 336.8 158.0 346.0 158.0" fill="none" stroke="#ff79ae" opacity=".75"/>
+<text x="147" y="184" fill="#ff79ae">TypeScript</text>
+<text x="235" y="184" fill="#dae1eb">27.6%</text>
+<defs><pattern id="p2" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#bd93f9" opacity=".10"/><path d="M0 0h2v2H0z M3 3h2v2H3z" fill="#bd93f9" opacity=".58"/></pattern></defs>
+<path d="M14 110.7C23.2 110.7 32.4 72.2 41.7 72.2C50.9 72.2 60.1 104.2 69.3 104.2C78.6 104.2 87.8 119.7 97.0 119.7C106.2 119.7 115.4 157.4 124.7 157.4C133.9 157.4 143.1 157.6 152.3 157.6C161.6 157.6 170.8 51.4 180.0 51.4C189.2 51.4 198.4 144.8 207.7 144.8C216.9 144.8 226.1 120.5 235.3 120.5C244.6 120.5 253.8 157.9 263.0 157.9C272.2 157.9 281.4 151.0 290.7 151.0C299.9 151.0 309.1 157.8 318.3 157.8C327.6 157.8 336.8 158.0 346.0 158.0L346 158.0C336.8 158.0 327.6 158.0 318.3 158.0C309.1 158.0 299.9 155.3 290.7 155.3C281.4 155.3 272.2 158.0 263.0 158.0C253.8 158.0 244.6 122.9 235.3 122.9C226.1 122.9 216.9 146.5 207.7 146.5C198.4 146.5 189.2 60.8 180.0 60.8C170.8 60.8 161.6 157.7 152.3 157.7C143.1 157.7 133.9 157.7 124.7 157.7C115.4 157.7 106.2 122.0 97.0 122.0C87.8 122.0 78.6 110.9 69.3 110.9C60.1 110.9 50.9 75.9 41.7 75.9C32.4 75.9 23.2 112.3 14.0 112.3Z" fill="url(#p2)"/>
+<path d="M14 110.7C23.2 110.7 32.4 72.2 41.7 72.2C50.9 72.2 60.1 104.2 69.3 104.2C78.6 104.2 87.8 119.7 97.0 119.7C106.2 119.7 115.4 157.4 124.7 157.4C133.9 157.4 143.1 157.6 152.3 157.6C161.6 157.6 170.8 51.4 180.0 51.4C189.2 51.4 198.4 144.8 207.7 144.8C216.9 144.8 226.1 120.5 235.3 120.5C244.6 120.5 253.8 157.9 263.0 157.9C272.2 157.9 281.4 151.0 290.7 151.0C299.9 151.0 309.1 157.8 318.3 157.8C327.6 157.8 336.8 158.0 346.0 158.0" fill="none" stroke="#bd93f9" opacity=".75"/>
+<text x="14" y="206" fill="#bd93f9">JSON</text>
+<text x="54" y="206" fill="#dae1eb">7.8%</text>
+<defs><pattern id="p3" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#edcd77" opacity=".10"/><path d="M0 0h2v2H0z M3 3h2v2H3z" fill="#edcd77" opacity=".58"/></pattern></defs>
+<path d="M14 104.1C23.2 104.1 32.4 70.4 41.7 70.4C50.9 70.4 60.1 97.5 69.3 97.5C78.6 97.5 87.8 119.7 97.0 119.7C106.2 119.7 115.4 157.4 124.7 157.4C133.9 157.4 143.1 157.6 152.3 157.6C161.6 157.6 170.8 51.3 180.0 51.3C189.2 51.3 198.4 144.8 207.7 144.8C216.9 144.8 226.1 120.5 235.3 120.5C244.6 120.5 253.8 157.7 263.0 157.7C272.2 157.7 281.4 151.0 290.7 151.0C299.9 151.0 309.1 157.8 318.3 157.8C327.6 157.8 336.8 158.0 346.0 158.0L346 158.0C336.8 158.0 327.6 157.8 318.3 157.8C309.1 157.8 299.9 151.0 290.7 151.0C281.4 151.0 272.2 157.9 263.0 157.9C253.8 157.9 244.6 120.5 235.3 120.5C226.1 120.5 216.9 144.8 207.7 144.8C198.4 144.8 189.2 51.4 180.0 51.4C170.8 51.4 161.6 157.6 152.3 157.6C143.1 157.6 133.9 157.4 124.7 157.4C115.4 157.4 106.2 119.7 97.0 119.7C87.8 119.7 78.6 104.2 69.3 104.2C60.1 104.2 50.9 72.2 41.7 72.2C32.4 72.2 23.2 110.7 14.0 110.7Z" fill="url(#p3)"/>
+<path d="M14 104.1C23.2 104.1 32.4 70.4 41.7 70.4C50.9 70.4 60.1 97.5 69.3 97.5C78.6 97.5 87.8 119.7 97.0 119.7C106.2 119.7 115.4 157.4 124.7 157.4C133.9 157.4 143.1 157.6 152.3 157.6C161.6 157.6 170.8 51.3 180.0 51.3C189.2 51.3 198.4 144.8 207.7 144.8C216.9 144.8 226.1 120.5 235.3 120.5C244.6 120.5 253.8 157.7 263.0 157.7C272.2 157.7 281.4 151.0 290.7 151.0C299.9 151.0 309.1 157.8 318.3 157.8C327.6 157.8 336.8 158.0 346.0 158.0" fill="none" stroke="#edcd77" opacity=".75"/>
+<text x="107" y="206" fill="#edcd77">Shell</text>
+<text x="155" y="206" fill="#dae1eb">3.7%</text>
+<defs><pattern id="p4" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#99a8bc" opacity=".10"/><path d="M0 0h2v2H0z M3 3h2v2H3z" fill="#99a8bc" opacity=".58"/></pattern></defs>
+<path d="M14 104.0C23.2 104.0 32.4 70.4 41.7 70.4C50.9 70.4 60.1 92.2 69.3 92.2C78.6 92.2 87.8 118.1 97.0 118.1C106.2 118.1 115.4 157.0 124.7 157.0C133.9 157.0 143.1 157.6 152.3 157.6C161.6 157.6 170.8 46.0 180.0 46.0C189.2 46.0 198.4 144.8 207.7 144.8C216.9 144.8 226.1 120.0 235.3 120.0C244.6 120.0 253.8 157.7 263.0 157.7C272.2 157.7 281.4 150.0 290.7 150.0C299.9 150.0 309.1 157.7 318.3 157.7C327.6 157.7 336.8 158.0 346.0 158.0L346 158.0C336.8 158.0 327.6 157.8 318.3 157.8C309.1 157.8 299.9 151.0 290.7 151.0C281.4 151.0 272.2 157.7 263.0 157.7C253.8 157.7 244.6 120.5 235.3 120.5C226.1 120.5 216.9 144.8 207.7 144.8C198.4 144.8 189.2 51.3 180.0 51.3C170.8 51.3 161.6 157.6 152.3 157.6C143.1 157.6 133.9 157.4 124.7 157.4C115.4 157.4 106.2 119.7 97.0 119.7C87.8 119.7 78.6 97.5 69.3 97.5C60.1 97.5 50.9 70.4 41.7 70.4C32.4 70.4 23.2 104.1 14.0 104.1Z" fill="url(#p4)"/>
+<path d="M14 104.0C23.2 104.0 32.4 70.4 41.7 70.4C50.9 70.4 60.1 92.2 69.3 92.2C78.6 92.2 87.8 118.1 97.0 118.1C106.2 118.1 115.4 157.0 124.7 157.0C133.9 157.0 143.1 157.6 152.3 157.6C161.6 157.6 170.8 46.0 180.0 46.0C189.2 46.0 198.4 144.8 207.7 144.8C216.9 144.8 226.1 120.0 235.3 120.0C244.6 120.0 253.8 157.7 263.0 157.7C272.2 157.7 281.4 150.0 290.7 150.0C299.9 150.0 309.1 157.7 318.3 157.7C327.6 157.7 336.8 158.0 346.0 158.0" fill="none" stroke="#99a8bc" opacity=".75"/>
+<text x="208" y="206" fill="#99a8bc">Other</text>
+<text x="256" y="206" fill="#dae1eb">3.4%</text>
+</g>
+</svg>
